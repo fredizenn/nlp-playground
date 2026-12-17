@@ -1,0 +1,31 @@
+# Python 3.12 recommended (TensorFlow support for newer versions can lag behind)
+
+# Notebooks
+jupyter
+ipykernel
+
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+
+# Classic NLP
+nltk
+spacy
+gensim
+Levenshtein
+
+# Deep learning
+tensorflow
+torch
+transformers
+sentence-transformers
+huggingface_hub
+
+# Retrieval / RAG
+rank-bm25
+pypdf
+chromadb

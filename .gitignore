@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+*.env
+
+# Local data (private chat exports, PDFs, generated files)
+data/
+*.pdf
+*.zip
+chroma_db/
+chroma/
+
+# Downloaded models / embeddings
+*.bin
+*.bin.gz
+gensim-data/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
